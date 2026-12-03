@@ -1,7 +1,6 @@
 class Macscope < Formula
   desc "Rootless btop-style system monitor for macOS"
   homepage "https://rbalage.github.io/macscope/"
-  version "0.3.0"
   license "MIT"
 
   on_macos do
